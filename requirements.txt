@@ -1,0 +1,12 @@
+psycopg2-binary
+Django~=5.2.6
+djangorestframework~=3.16.1
+common-structure-microservices
+drf-spectacular~=0.28.0
+pytest~=8.4.2
+pytest-django
+pytest-cov
+common_structure_microservices~=0.0.52
+django-filter~=25.1
+celery~=5.5.3
+pytest-mock
